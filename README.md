@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/03_maritime-rag-judge_16x9.jpg" alt="maritime-rag-judge" width="100%" />
+</p>
+
 # kant_project_3
 
 KANT 3차 프로젝트 (proj_3rd): PDF 기반 RAG 질의응답 서비스와 세 가지 검색 방식 비교.
